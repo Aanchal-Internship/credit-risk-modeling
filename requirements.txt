@@ -1,0 +1,14 @@
+# Requirements for Credit Risk Assessment and Loan Default Prediction System
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+imbalanced-learn
+shap
+matplotlib
+seaborn
+streamlit
+plotly
+joblib
+kaggle

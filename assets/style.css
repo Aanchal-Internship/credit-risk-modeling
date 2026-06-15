@@ -1,0 +1,42 @@
+/* assets/style.css */
+/* Modern dark theme with teal accent */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Streamlit custom CSS class for containers */
+.stContainer {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #0ff 0%, #0bb 100%);
+  color: #121212;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,255,255,0.4);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+  background: #1e1e1e;
+}
+
+/* Header */
+h1, h2, h3, h4 {
+  color: #0ff;
+}
